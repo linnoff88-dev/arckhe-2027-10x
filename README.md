@@ -110,4 +110,4 @@ minha-pasta/
 
 ## Licença
 
-MIT. Grátis no [arckhe](https://arckhe).
+MIT. Grátis no [arckhe](https://github.com/linnoff88-dev/arckhe-2027-10x).
