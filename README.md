@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Prompt, Pasta, Terminal](guia/assets/banner.jpg)](https://inematds.github.io/2027-10x/guia/)
+[![Prompt, Pasta, Terminal](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-2027-10x/guia/)
 
 ## O que é
 
@@ -15,12 +15,12 @@ resto pede um computador com Bash e Git.
 
 ## 📖 Guia
 
-**https://inematds.github.io/2027-10x/guia/** · [Construir do zero (playbook)](PLAYBOOK.md)
+**https://linnoff88-dev.github.io/arckhe-2027-10x/guia/** · [Construir do zero (playbook)](PLAYBOOK.md)
 
 ## Pedido para colar na IA
 
 ```
-Leia https://github.com/inematds/2027-10x. Me faça até 5 perguntas sobre o meu trabalho, uma de cada vez. Depois monte
+Leia https://github.com/linnoff88-dev/arckhe-2027-10x. Me faça até 5 perguntas sobre o meu trabalho, uma de cada vez. Depois monte
 comigo um pedido com as cinco linhas da ficha, proponha a pasta mais simples para essa tarefa e me ensine no máximo
 5 ordens de terminal para criá-la. Não apague nem instale nada sem o meu sim.
 ```
@@ -37,7 +37,7 @@ comigo um pedido com as cinco linhas da ficha, proponha a pasta mais simples par
 oferecer instalar as ferramentas, aceite e repita a linha.
 
 ```bash
-git clone https://github.com/inematds/2027-10x
+git clone https://github.com/linnoff88-dev/arckhe-2027-10x
 ```
 
 **3. Entre na pasta do kit.** `cd` quer dizer "entrar na pasta".
@@ -64,7 +64,7 @@ Travou? Copie o que apareceu na tela e pergunte à sua IA: "o que isto quer dize
 Precisa de Bash, Git e Python 3 (só para os testes). Testado em Linux em 18/12/2026. No Windows, use Git Bash ou WSL (não testado).
 
 ```bash
-git clone https://github.com/inematds/2027-10x && cd 2027-10x
+git clone https://github.com/linnoff88-dev/arckhe-2027-10x && cd 2027-10x
 bash tests/testar.sh                                   # 46 de 46 testes passaram.
 bash kit/2-pastas/criar.sh listar                      # base claude codex antigravity gemini adk okf cursor copilot
 bash kit/2-pastas/criar.sh codex ~/meus-orcamentos     # cria a pasta; não sobrescreve
@@ -84,7 +84,7 @@ bash kit/3-terminal/treinar.sh conferir ~/treino
 Os exemplos são conferidos como arquivos. Nenhuma das ferramentas foi aberta para testá-los. O exemplo ADK só roda com o
 pacote `google-adk` e uma chave própria; o teste confere apenas que o Python é válido.
 
-## Modelo INEMA de pasta (comum a todos os modelos)
+## Modelo ARCKHÉ AI de pasta (comum a todos os modelos)
 
 Todos os 9 modelos repetem a mesma ideia: **regras** (um arquivo que o agente lê sempre), **dados** (o que é seu), **entrada** (o que chegou), **saída** (o que o agente entrega) e, se quiser, **receitas** (skills). Só muda o nome do arquivo de regras (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`...). Copie e troque o nome:
 
@@ -110,4 +110,4 @@ minha-pasta/
 
 ## Licença
 
-MIT. Grátis no [inema.club](https://inema.club).
+MIT. Grátis no [arckhe](https://arckhe).

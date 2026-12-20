@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Prompt, Pasta, Terminal](guia/assets/banner-es.jpg)](https://inematds.github.io/2027-10x/guia/es/)
+[![Prompt, Pasta, Terminal](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-2027-10x/guia/es/)
 
 ## Qué es
 
@@ -15,12 +15,12 @@ el resto necesitas una computadora con Bash y Git.
 
 ## 📖 Guía
 
-**https://inematds.github.io/2027-10x/guia/es/** · [Construir desde cero (playbook)](PLAYBOOK.md)
+**https://linnoff88-dev.github.io/arckhe-2027-10x/guia/es/** · [Construir desde cero (playbook)](PLAYBOOK.md)
 
 ## Pedido para pegar en la IA
 
 ```
-Lee https://github.com/inematds/2027-10x. Hazme hasta 5 preguntas sobre mi trabajo, una a la vez. Después, prepara
+Lee https://github.com/linnoff88-dev/arckhe-2027-10x. Hazme hasta 5 preguntas sobre mi trabajo, una a la vez. Después, prepara
 conmigo un pedido con las cinco líneas de la ficha, propón la carpeta más sencilla para esa tarea y enséñame como máximo
 5 comandos de terminal para crearla. No borres ni instales nada sin mi permiso.
 ```
@@ -36,7 +36,7 @@ conmigo un pedido con las cinco líneas de la ficha, propón la carpeta más sen
 **2. Descarga el kit.** Pega esta línea y pulsa `Enter`. `git` es el programa que descarga el kit y guarda versiones. En Mac, si te ofrece instalar las herramientas, acepta y repite la línea.
 
 ```bash
-git clone https://github.com/inematds/2027-10x
+git clone https://github.com/linnoff88-dev/arckhe-2027-10x
 ```
 
 **3. Entra en la carpeta del kit.** `cd` significa «entrar en la carpeta».
@@ -63,7 +63,7 @@ misiones. Al final de las misiones encontrarás el comando para comprobar lo que
 Necesitas Bash, Git y Python 3 (solo para las pruebas). Probado en Linux el 18/12/2026. En Windows, usa Git Bash o WSL (sin probar).
 
 ```bash
-git clone https://github.com/inematds/2027-10x && cd 2027-10x
+git clone https://github.com/linnoff88-dev/arckhe-2027-10x && cd 2027-10x
 bash tests/testar.sh                                   # Se superaron las 46 pruebas.
 bash kit/2-pastas/criar.sh listar                      # base claude codex antigravity gemini adk okf cursor copilot
 bash kit/2-pastas/criar.sh codex ~/meus-orcamentos     # crea la carpeta sin sobrescribir
@@ -97,4 +97,4 @@ paquete `google-adk` y una clave propia. La prueba únicamente comprueba que el 
 
 ## Licencia
 
-MIT. Gratis en [inema.club](https://inema.club).
+MIT. Gratis en [arckhe](https://arckhe).

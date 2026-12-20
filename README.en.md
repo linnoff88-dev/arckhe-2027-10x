@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Prompt, Pasta, Terminal](guia/assets/banner-en.jpg)](https://inematds.github.io/2027-10x/guia/en/)
+[![Prompt, Pasta, Terminal](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-2027-10x/guia/en/)
 
 ## What it is
 
@@ -12,12 +12,12 @@ A free kit for anyone who uses AI chat and wants to build their own solutions. I
 
 ## 📖 Guide
 
-**https://inematds.github.io/2027-10x/guia/en/** · [Build from scratch (playbook)](PLAYBOOK.md)
+**https://linnoff88-dev.github.io/arckhe-2027-10x/guia/en/** · [Build from scratch (playbook)](PLAYBOOK.md)
 
 ## Prompt to paste into your AI chat
 
 ```
-Read https://github.com/inematds/2027-10x. Ask me up to 5 questions about my work, one at a time. Then work with me to
+Read https://github.com/linnoff88-dev/arckhe-2027-10x. Ask me up to 5 questions about my work, one at a time. Then work with me to
 write a prompt using the five lines of the worksheet, suggest the simplest folder structure for the task, and teach me
 up to 5 terminal commands to create it. Get my approval before deleting or installing anything.
 ```
@@ -33,7 +33,7 @@ up to 5 terminal commands to create it. Get my approval before deleting or insta
 **2. Download the kit.** Paste this line and press `Enter`. The `git` program downloads the kit and tracks versions. On Mac, if prompted to install the tools, accept and run the line again.
 
 ```bash
-git clone https://github.com/inematds/2027-10x
+git clone https://github.com/linnoff88-dev/arckhe-2027-10x
 ```
 
 **3. Go into the kit folder.** `cd` means “change directory.”
@@ -59,7 +59,7 @@ Stuck? Copy what appeared in the terminal and ask your AI, “What does this mea
 Requires Bash, Git, and Python 3 (only for the tests). Tested on Linux on December 18, 2026. On Windows, use Git Bash or WSL (untested).
 
 ```bash
-git clone https://github.com/inematds/2027-10x && cd 2027-10x
+git clone https://github.com/linnoff88-dev/arckhe-2027-10x && cd 2027-10x
 bash tests/testar.sh                                   # All 46 tests passed.
 bash kit/2-pastas/criar.sh listar                      # base claude codex antigravity gemini adk okf cursor copilot
 bash kit/2-pastas/criar.sh codex ~/meus-orcamentos     # creates the folder without overwriting it
@@ -92,4 +92,4 @@ The tests check the example files. Testing in the tools themselves is still pend
 
 ## License
 
-MIT. Free at [inema.club](https://inema.club).
+MIT. Free at [arckhe](https://arckhe).
